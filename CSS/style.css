@@ -1,0 +1,360 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    font-family: "Inter", sans-serif;
+}
+/* Universal CSS Start */
+nav{
+    margin-top: 50px;
+}
+h2{
+    color:#1E1E1E;
+    font-size: 45px;
+}
+p{
+    color: #787878;
+    font-size: 16px;
+    line-height: 26px;
+}
+li{
+    list-style: none;
+}
+
+/* Universal CSS Start */
+
+/* Navbar Start */
+.navbar-collapse{
+    padding-left: 196px;
+}
+.navbar-nav{
+    gap:60px;
+    font-size: 18px;
+    font-weight: 500;
+}
+.navbar-nav a:hover{
+    color:#E90024;
+}
+.nav-button{
+    gap:16px;
+}
+.btn{
+    background-color: #E90024;
+    color: #FFFFFF;
+    font-size: 20px;
+    padding: 16px 42px;
+}
+/* Navbar End */
+
+/* Hero Section Start */
+.instragam h1{
+    font-size: 73.6px;
+    width: 707px;
+    line-height: 96.3px;
+}
+.instragam h1 span{
+    font-weight: 800;
+}
+.instragam p{
+    font-size: 18.2px;
+    line-height: 29.4px;
+    width: 446px;
+    padding: 22px 0px 33px 0px;
+}
+/* Hero Section End */
+
+/* Instragram Likes Section Start */
+.instragram-like{
+    margin-top: 150px;
+    margin-bottom: 150px;
+    background-color: #F4F4F4;
+    height: 300px;
+    padding: 97px 111px 0px 112px;
+    line-height: 55px;
+    border-radius: 30px;
+}
+.instragram-like-count{
+    gap:149px;
+}
+.like-count{
+    gap:8px;
+}
+/* Instragram Likes Section End */
+
+/* How Pump Insta Work Part Start */
+.pump-insta{
+    width: 751px;
+  
+    padding-bottom: 60px;
+}
+.pump-insta h2{
+    padding-bottom:20px ;
+}
+.instra-work-items{
+    height: 460px;
+    width: 425px;
+    padding: 88px 50px 84px 60px;
+    box-shadow: 0px 15px 50px 0px #0000000f;
+    border-radius:30px;
+}
+.instra-work-items h3{
+    font-size: 25px;
+    color:#1E1E1E;
+    padding: 43px 0px 30px 0px;   
+}
+/* How Pump Insta Work Part End */
+
+/* Play go part Start */
+.play-gone-bannar{
+    margin: 150px 0px;
+    position: relative;
+}
+.play-gone-out-circle{
+    height: 183px;
+    width: 183px;
+    background-color: #e9002320;
+    border-radius: 50%;
+
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+.play-gone-in-circle{
+    height: 120px;
+    width: 120px;
+    background-color: #e9002344;
+    border-radius: 50%;
+}
+/* Play go Part End */
+
+/* Why Choose Pump Insta Start */
+#why-choose-insta{
+    background-color: #F4F4F4;
+}
+.choose-insta{
+    padding-top: 142px;
+}
+.choose-insta p{
+    padding-top: 20px;
+    padding-bottom: 60px;
+}
+.why-choose-insta-items{
+    height: 505px;
+    width: 425px;
+    background-color: #FFFFFF;
+    padding: 67px 50px;
+    border-radius: 30px;
+    box-shadow: 0px 15px 50px 0px #0000000f;
+    margin-bottom: 158px;
+}
+.why-choose-insta-items h3{
+    padding: 40px 0px 30px 0px;
+}
+/* Why Choose Pump Insta End */
+
+/* How Pump Insta Work Part Start */
+.how-pump-insta-work{
+    margin-top: 60px;
+}
+.how-pump-insta-work-items{
+    height: 637px;
+    width: 424px;
+    border-radius: 30px;
+    margin-top: 60px;
+    box-shadow: 0px 15px 50px 0px #0000000f;
+}
+.how-pump-insta-work-items-header{
+    padding-top: 65px;
+}
+.how-pump-insta-work-header h2{
+    padding: 142px 0px 20px 0px;
+}
+.how-pump-insta-work-items-save{
+    background-color: #e900231a;
+    color: #E90024;
+    padding: 11px 68px;
+    font-size: 20px;
+    line-height: 26px;
+    width: 214px;
+    border-radius: 5px;
+}
+.how-pump-insta-work-items h3{
+    padding: 50px 0px 30px 0px;
+}
+.how-pump-insta-work-items ul{
+    padding: 0px 90px 0px 90px;
+}
+.how-pump-insta-work-items h2{
+    padding: 40px 0px 50px 90px;
+}
+.how-pump-insta-work-items ul li{
+    margin-bottom: 15px;
+}
+.how-pump-insta-work-items button{
+    padding: 16px;
+}
+.how-pump-insta-work-items button:hover ~ h2, .how-pump-insta-work-items:hover h2 {
+    color:#E90024;
+}
+.purchase-button{
+    height: 56px;
+    width: 180px;
+    border-radius: 5px;
+    color: #E90024;
+    background-color: #FFFFFF;
+    padding: 16px 44px;
+    border-width: 1;
+    border-color:#E90024 !important;
+    font-size: 20px;
+}
+.purchase-button:hover{
+    background-color: #E90024;
+    color: #FFFFFF;
+}
+.purchase-button:hover #Price h2{
+    color: #E90024;
+}
+/* How Pump Insta Work Part End */
+
+/* Customer Rating Part Start */
+#Customer-Rating{
+    margin: 150px 0px;
+}
+.coustomer-review-part{
+    margin-top: 60px;
+    margin-bottom: 150px;
+}
+.coustomer-review{
+    height: 496px;
+    box-shadow: 0px 15px 50px 0px #0000000f;
+    border-radius:30px;
+}
+.coustomer-review-detalis{
+    padding: 41px 42px 25px 42px;
+}
+.coustomer-review-detalis h4{
+    color: #4B4B4B;
+    font-size: 20px;
+    line-height: 26px;
+    padding-left: 20px;
+}
+.coustomer-comments{
+    height: 291px;
+    background-color: #F4F4F4;
+    border-radius: 10px;
+    margin: 20px 0px;
+    padding: 35px 53px;
+}
+.coustomer-star-rating{
+    width: 110.5px;
+    height: 18px;
+    margin-bottom: 20px;
+}
+.user-react-icons img{
+    padding-right: 15px;
+}
+/* Customer Rating Part End */
+
+/* FAQ Section Start */
+.accordion-button{
+    padding: 38px;
+    border-radius: 20px;    
+}
+.accordion-item{
+     margin-top: 20px;
+     border: 1px solid #E8E8E8;   
+     border-radius: 20px; 
+}
+.accordion-button:not(.collapsed) {
+    color: #E90024;
+    background-color: white;
+    box-shadow: none;
+}
+.accordion-button:focus{
+    box-shadow: none;
+}
+.accordion-button::after {
+  font-family: "Font Awesome 6 Free";
+  font-weight: 900;
+  content: "\f067" !important;
+  position: absolute;
+  right: 20px;
+  font-size: 18px;
+}
+.accordion-button:not(.collapsed)::after {
+    content: "\f068" !important;
+
+}
+.accordion-button::after {
+  display: none;
+}
+.accordion-button:not(.collapsed)::before {
+  content: "\f068";
+}
+.accordion-button::before {
+  font-family: "Font Awesome 6 Free";
+  font-weight: 900;
+  content: "\f067";
+  position: absolute;
+  right: 20px;
+  font-size: 18px;
+}
+.accordion-flush>.accordion-item>.accordion-collapse, .accordion-flush>.accordion-item>.accordion-header .accordion-button, .accordion-flush>.accordion-item>.accordion-header .accordion-button.collapsed {
+    border: 1px solid #E8E8E8;
+    border-radius: 20px;
+}
+/* FAQ Section End */
+
+/* Footer part start */
+#Footer{
+    background-color: #F4F4F4;
+    margin-top: 150px;
+    height: 608px;
+}
+.footer-main{
+    padding-top: 150px;    
+}
+.footer-left p{
+    padding: 30px 0px 20px 0px;
+    width: 366px;
+}
+.footer-center h6{
+    font-size: 20px;
+    color: #1E1E1E;
+    padding-left: 32px;
+}
+.footer-list-items{
+    margin-top: 42px;
+    gap: 20px;
+}
+.footer-list-items a{
+    text-decoration: none;
+    color: #787878;
+    font-size: 16px;
+    list-style: 26px;
+}
+.footer-right h6{
+    font-size: 20px;
+    color: #1E1E1E;
+}
+.footer-right p{
+    padding: 42px 0px 20px 0px;
+    width: 320px;
+}
+.footer-right-sign-up button, input{   
+    height: 56px;
+    border: none;
+    border-radius: 10px; 
+}
+.footer-right-sign-up button{   
+    width: 112px;
+    background-color: #E90024;
+    color: #FFFFFF;
+    font-size: 16px;
+    line-height: 26px;
+    padding: 15px 17px;       
+}
+.footer-right-sign-up input{   
+    padding: 15px 0px 15px 18px;       
+}
+/* Footer part end */
