@@ -8,13 +8,14 @@
     <link rel="icon" type="image/x-icon" href="Images/logo3.png">
     <link rel="stylesheet" href="CSS/bootstrap.min.css">
     <link rel="stylesheet" href="CSS/all.min.css">
-    <link  rel="stylesheet"   href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" /> 
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
         href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
         rel="stylesheet">
     <link rel="stylesheet" href="CSS/style.css">
+    <link rel="stylesheet" href="CSS/responsive.css">
 </head>
 
 <body>
@@ -28,26 +29,65 @@
                             <img src="Images/00 logo.png" alt="">
                         </a>
                     </div>
-                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
-                        data-bs-target="#navbarNavAltMarkup" aria-controls="navbarNavAltMarkup" aria-expanded="false"
-                        aria-label="Toggle navigation">
+                    <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas"
+                        data-bs-target="#offcanvasExample" aria-controls="offcanvasExample">
                         <span class="navbar-toggler-icon"></span>
                     </button>
                     <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
-                        <div class="navbar-nav">
-                            <a class="nav-link active text-danger" aria-current="page" href="#">Home</a>
-                            <a class="nav-link" href="#">Our Products</a>
-                            <a class="nav-link" href="#">Contact Us</a>
-                            <a class="nav-link" href="#">FAQs</a>
+                        <ul class="navbar-nav">
+                            <li>
+                                <a class="nav-link active text-danger" aria-current="page" href="#">Home</a>
+                            </li>
+                            <li>
+                                <a class="nav-link" href="#">Our Products</a>
+                            </li>
+                            <li>
+                                <a class="nav-link" href="#">Contact Us</a>
+                            </li>
+                            <li>
+                                <a class="nav-link" href="#">FAQs</a>
+                            </li>
+                        </ul>
+                        <div class="nav-button d-flex">
+                            <img src="Images/serarch icon.svg" alt="#">
+                            <img src="Images/cart shop.svg" alt="#">
+                            <button type="button" class="btn fw-semibold">Sign In</button>
                         </div>
                     </div>
+                </div>
+            </nav>
+
+            <!-- Add offcanvas for md screen size inter in toggler button -->
+            <div class="offcanvas offcanvas-start" tabindex="-1" id="offcanvasExample"
+                aria-labelledby="offcanvasExampleLabel">
+                <div class="offcanvas-header">
+                    <a class="navbar-brand" href="#">
+                        <img src="Images/00 logo.png" alt="">
+                    </a>
+                    <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+                </div>
+                <div class="offcanvas-body">
+                    <ul class="navbar-nav">
+                        <li>
+                            <a class="nav-link active text-danger" aria-current="page" href="#">Home</a>
+                        </li>
+                        <li>
+                            <a class="nav-link" href="#">Our Products</a>
+                        </li>
+                        <li>
+                            <a class="nav-link" href="#">Contact Us</a>
+                        </li>
+                        <li>
+                            <a class="nav-link" href="#">FAQs</a>
+                        </li>
+                    </ul>
                     <div class="nav-button d-flex">
                         <img src="Images/serarch icon.svg" alt="#">
                         <img src="Images/cart shop.svg" alt="#">
                         <button type="button" class="btn fw-semibold">Sign In</button>
                     </div>
                 </div>
-            </nav>
+            </div>
         </div>
     </section>
     <!-- Navbar End -->
@@ -56,15 +96,15 @@
     <section id="HeroSection mt-6" class="container">
 
         <div class="row align-items-center">
-            <div class="col-6 instragam">
+            <div class="col-md-4 instragam">
                 <h1 class="text-drak fw-semibold">Collect Real & Organic <span class="text-danger">Instagram</span>
                     Followers</h1>
                 <p class="fs-nomal">We're the only service in the world that provides you with likes from real people.
                     Try our free trial and see for yourself.</p>
-                <button type="button" class="btn fw-semibold" style="padding: 18px 38.5px;">Get Started</button>
+                <button type="button" class="btn fw-semibold">Get Started</button>
             </div>
-            <div class="col-6">
-                <img src="Images/01.png" alt="#">
+            <div class="col-md-8">
+                <img src="Images/01.png" alt="#" class="background-image">
             </div>
         </div>
 
@@ -72,20 +112,20 @@
     <!-- Hero Section End -->
 
     <!-- Instragram Likes Section Start -->
-    <div class="instragram-like container d-flex justify-content-between">
-        <div>
-            <h2 class="fw-bold">Instagram <span class="d-block">Likes</span></h2>
-        </div>
-        <div class="instragram-like-count d-flex">
-            <div class="like-count d-flex flex-column">
+    <div class="container-md">
+        <div class="row instragram-like container d-flex align-items-center justify-content-evenly align-self-baseline">
+            <div class="col-md-3 text-center">
+                <h2 class="fw-bold">Instagram <span class="d-block">Likes</span></h2>
+            </div>
+            <div class="col-md-3 like-count d-flex flex-column text-center">
                 <h2 class="fw-bold">13.68M</h2>
                 <p class="fw-normal">Likes Given</p>
             </div>
-            <div class="like-count d-flex flex-column">
+            <div class="col-md-3 like-count d-flex flex-column text-center">
                 <h2 class="fw-bold">12.74K</h2>
                 <p class="fw-normal">Happy Clients</p>
             </div>
-            <div class="like-count d-flex flex-column">
+            <div class="col-md-3 like-count d-flex flex-column text-center">
                 <h2 class="fw-bold">3.56K</h2>
                 <p class="fw-normal">Became Famous</p>
             </div>
@@ -99,14 +139,14 @@
             <div class="text-center pump-insta m-auto">
                 <h2 class="fw-semibold">How Pump Insta Work</h2>
                 <p class="fs-nomal">However, if they see other members in their social network actively participating,
-                    <span class="d-block"> it makes investing time into a social media profile both fun and easy. Pump
+                    <span> it makes investing time into a social media profile both fun and easy. Pump
                         Insta is here to help! </span> Buy Instagram followers, likes and views that are delivered
                     instantly and safely.
                 </p>
             </div>
             <div class="instra-work">
                 <div class="row">
-                    <div class="col-4  ">
+                    <div class="col-md-4">
                         <div class="instra-work-items">
                             <img src="Images/pump-1.png" alt="#">
                             <h3 class="fw-semibold">Pick a package</h3>
@@ -114,7 +154,7 @@
                                 free to get in touch if you have an inquiry about a bulk order.</p>
                         </div>
                     </div>
-                    <div class="col-4">
+                    <div class="col-md-4">
                         <div class="instra-work-items">
                             <img src="Images/pump-2.png" alt="#">
                             <h3 class="fw-semibold">Enter Details</h3>
@@ -122,7 +162,7 @@
                                 provide us with your Instagram username and leave the rest to us!</p>
                         </div>
                     </div>
-                    <div class="col-4">
+                    <div class="col-md-4">
                         <div class="instra-work-items">
                             <img src="Images/pump-3.png" alt="#">
                             <h3 class="fw-semibold">See the growth</h3>
@@ -142,7 +182,7 @@
             <img src="Images/play-gone.jpg" alt="#" class="img-fluid">
             <div class="play-gone-out-circle d-flex justify-content-center align-items-center">
                 <div class="play-gone-in-circle d-flex justify-content-center align-items-center">
-                    <img src="Images/play go.png" alt="#">
+                    <img src="Images/play go.png" alt="#" class="play-icon">
                 </div>
             </div>
         </div>
@@ -162,7 +202,7 @@
                 </div>
             </div>
             <div class="row">
-                <div class="col-4  ">
+                <div class="col-md-4">
                     <div class="why-choose-insta-items">
                         <img src="Images/why choose pump 01.png" alt="#">
                         <h3 class="fw-semibold">High Quality Profiles</h3>
@@ -172,7 +212,7 @@
                             your Insta reputation is in good hands</p>
                     </div>
                 </div>
-                <div class="col-4  ">
+                <div class="col-md-4">
                     <div class="why-choose-insta-items">
                         <img src="Images/why choose pump 02.png" alt="#">
                         <h3 class="fw-semibold">Instant Delivery</h3>
@@ -181,7 +221,7 @@
                             issue? Our dedicated support team is available for you 24/7 over email and chat.</p>
                     </div>
                 </div>
-                <div class="col-4  ">
+                <div class="col-md-4">
                     <div class="why-choose-insta-items">
                         <img src="Images/why choose pump 03.png" alt="#">
                         <h3 class="fw-semibold">24/7 Customer Support</h3>
@@ -207,7 +247,7 @@
                 </div>
             </div>
             <div class="row how-pump-insta-work">
-                <div class="col-4">
+                <div class="col-md-4">
                     <div class="how-pump-insta-work-items m-auto text-center">
                         <div class="how-pump-insta-work-items-header">
                             <div class="how-pump-insta-work-items-save fw-semibold m-auto">Save $2</div>
@@ -235,7 +275,7 @@
                         <button class="btn purchase-button fw-semibold">Purchase</button>
                     </div>
                 </div>
-                <div class="col-4">
+                <div class="col-md-4">
                     <div class="how-pump-insta-work-items m-auto text-center">
                         <div class="how-pump-insta-work-items-header">
                             <div class="how-pump-insta-work-items-save fw-semibold m-auto">Save $2</div>
@@ -263,7 +303,7 @@
                         <button class="btn purchase-button fw-semibold">Purchase</button>
                     </div>
                 </div>
-                <div class="col-4">
+                <div class="col-md-4">
                     <div class="how-pump-insta-work-items m-auto text-center">
                         <div class="how-pump-insta-work-items-header">
                             <div class="how-pump-insta-work-items-save fw-semibold m-auto">Save $2</div>
@@ -308,131 +348,443 @@
             </div>
 
             <div class="coustomer-review-part">
-                <div class="row">
-                    <div class="col coustomer-review">
-                        <div class="coustomer-review-detalis">
+
+
+                <div id="carouselExampleIndicators" class="carousel slide">
+                    <div class="carousel-indicators">
+                        <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0"
+                            class="active" aria-current="true" aria-label="Slide 1"></button>
+                        <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1"
+                            aria-label="Slide 2"></button>
+                        <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2"
+                            aria-label="Slide 3"></button>
+                    </div>
+                    <div class="carousel-inner">
+                        <div class="carousel-item active">
                             <div class="row">
-                                <div class="d-flex align-items-center justify-content-between">
-                                    <div class="d-flex align-items-center">
-                                        <img src="Images/coustomer-1.png" alt="#">
-                                        <h4 class="fw-semibold">Lynn Patterson</h4>
+                                <div class="col coustomer-review">
+                                    <div class="coustomer-review-detalis">
+                                        <div class="row">
+                                            <div class="d-flex align-items-center justify-content-between">
+                                                <div class="d-flex align-items-center">
+                                                    <img src="Images/coustomer-1.png" alt="#">
+                                                    <h4 class="fw-semibold">Lynn Patterson</h4>
+                                                </div>
+                                                <img src="Images/icon details.png" alt="#" width="40.35px"
+                                                    height="6.78px">
+                                            </div>
+                                        </div>
+                                        <div class="row">
+                                            <div class="coustomer-comments">
+                                                <div class="coustomer-star-rating">
+                                                    <img src="Images/icon start.png" alt="#">
+                                                    <img src="Images/icon start.png" alt="#">
+                                                    <img src="Images/icon start.png" alt="#">
+                                                    <img src="Images/icon start.png" alt="#">
+                                                    <img src="Images/icon start.png" alt="#">
+                                                </div>
+                                                <div>
+                                                    <p>However, if they see other members in their social network
+                                                        actively
+                                                        participating, it makes investing time into a social media
+                                                        profile both fun
+                                                        and easy. Pump Insta is here to help!</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="row">
+                                            <div class=" d-flex justify-content-between">
+                                                <div class="user-react-icons ">
+                                                    <img src="Images/icon react.png" alt="#">
+                                                    <img src="Images/icon massage.png" alt="#">
+                                                    <img src="Images/icon share.png" alt="#">
+                                                </div>
+                                                <div>
+                                                    <img src="Images/icon save.png" alt="#">
+                                                </div>
+                                            </div>
+                                        </div>
                                     </div>
-                                    <img src="Images/icon details.png" alt="#" width="40.35px" height="6.78px">
+                                </div>
+                                <div class="col coustomer-review">
+                                    <div class="coustomer-review-detalis">
+                                        <div class="row">
+                                            <div class="d-flex align-items-center justify-content-between">
+                                                <div class="d-flex align-items-center">
+                                                    <img src="Images/coustomer-2.png" alt="#">
+                                                    <h4 class="fw-semibold">@Kiyan S.</h4>
+                                                </div>
+                                                <img src="Images/icon details.png" alt="#" width="40.35px"
+                                                    height="6.78px">
+                                            </div>
+                                        </div>
+                                        <div class="row">
+                                            <div class="coustomer-comments">
+                                                <div class="coustomer-star-rating">
+                                                    <img src="Images/icon start.png" alt="#">
+                                                    <img src="Images/icon start.png" alt="#">
+                                                    <img src="Images/icon start.png" alt="#">
+                                                    <img src="Images/icon start.png" alt="#">
+                                                    <img src="Images/icon start.png" alt="#">
+                                                </div>
+                                                <div>
+                                                    <p>However, if they see other members in their social network
+                                                        actively
+                                                        participating, it makes investing time into a social media
+                                                        profile both fun
+                                                        and easy. Pump Insta is here to help!</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="row">
+                                            <div class=" d-flex justify-content-between">
+                                                <div class="user-react-icons ">
+                                                    <img src="Images/icon react.png" alt="#">
+                                                    <img src="Images/icon massage.png" alt="#">
+                                                    <img src="Images/icon share.png" alt="#">
+                                                </div>
+                                                <div>
+                                                    <img src="Images/icon save.png" alt="#">
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col coustomer-review">
+                                    <div class="coustomer-review-detalis">
+                                        <div class="row">
+                                            <div class="d-flex align-items-center justify-content-between">
+                                                <div class="d-flex align-items-center">
+                                                    <img src="Images/coustomer-3.png" alt="#">
+                                                    <h4 class="fw-semibold">Emmett Bowers</h4>
+                                                </div>
+                                                <img src="Images/icon details.png" alt="#" width="40.35px"
+                                                    height="6.78px">
+                                            </div>
+                                        </div>
+                                        <div class="row">
+                                            <div class="coustomer-comments">
+                                                <div class="coustomer-star-rating">
+                                                    <img src="Images/icon start.png" alt="#">
+                                                    <img src="Images/icon start.png" alt="#">
+                                                    <img src="Images/icon start.png" alt="#">
+                                                    <img src="Images/icon start.png" alt="#">
+                                                    <img src="Images/icon start.png" alt="#">
+                                                </div>
+                                                <div>
+                                                    <p>However, if they see other members in their social network
+                                                        actively
+                                                        participating, it makes investing time into a social media
+                                                        profile both fun
+                                                        and easy. Pump Insta is here to help!</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="row">
+                                            <div class=" d-flex justify-content-between">
+                                                <div class="user-react-icons ">
+                                                    <img src="Images/icon react.png" alt="#">
+                                                    <img src="Images/icon massage.png" alt="#">
+                                                    <img src="Images/icon share.png" alt="#">
+                                                </div>
+                                                <div>
+                                                    <img src="Images/icon save.png" alt="#">
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
                                 </div>
                             </div>
+                        </div>
+                        <div class="carousel-item">
                             <div class="row">
-                                <div class="coustomer-comments">
-                                    <div class="coustomer-star-rating">
-                                        <img src="Images/icon start.png" alt="#">
-                                        <img src="Images/icon start.png" alt="#">
-                                        <img src="Images/icon start.png" alt="#">
-                                        <img src="Images/icon start.png" alt="#">
-                                        <img src="Images/icon start.png" alt="#">
+                                <div class="col coustomer-review">
+                                    <div class="coustomer-review-detalis">
+                                        <div class="row">
+                                            <div class="d-flex align-items-center justify-content-between">
+                                                <div class="d-flex align-items-center">
+                                                    <img src="Images/coustomer-1.png" alt="#">
+                                                    <h4 class="fw-semibold">Lynn Patterson</h4>
+                                                </div>
+                                                <img src="Images/icon details.png" alt="#" width="40.35px"
+                                                    height="6.78px">
+                                            </div>
+                                        </div>
+                                        <div class="row">
+                                            <div class="coustomer-comments">
+                                                <div class="coustomer-star-rating">
+                                                    <img src="Images/icon start.png" alt="#">
+                                                    <img src="Images/icon start.png" alt="#">
+                                                    <img src="Images/icon start.png" alt="#">
+                                                    <img src="Images/icon start.png" alt="#">
+                                                    <img src="Images/icon start.png" alt="#">
+                                                </div>
+                                                <div>
+                                                    <p>However, if they see other members in their social network
+                                                        actively
+                                                        participating, it makes investing time into a social media
+                                                        profile both fun
+                                                        and easy. Pump Insta is here to help!</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="row">
+                                            <div class=" d-flex justify-content-between">
+                                                <div class="user-react-icons ">
+                                                    <img src="Images/icon react.png" alt="#">
+                                                    <img src="Images/icon massage.png" alt="#">
+                                                    <img src="Images/icon share.png" alt="#">
+                                                </div>
+                                                <div>
+                                                    <img src="Images/icon save.png" alt="#">
+                                                </div>
+                                            </div>
+                                        </div>
                                     </div>
-                                    <div>
-                                        <p>However, if they see other members in their social network actively
-                                            participating, it makes investing time into a social media profile both fun
-                                            and easy. Pump Insta is here to help!</p>
+                                </div>
+                                <div class="col coustomer-review">
+                                    <div class="coustomer-review-detalis">
+                                        <div class="row">
+                                            <div class="d-flex align-items-center justify-content-between">
+                                                <div class="d-flex align-items-center">
+                                                    <img src="Images/coustomer-2.png" alt="#">
+                                                    <h4 class="fw-semibold">@Kiyan S.</h4>
+                                                </div>
+                                                <img src="Images/icon details.png" alt="#" width="40.35px"
+                                                    height="6.78px">
+                                            </div>
+                                        </div>
+                                        <div class="row">
+                                            <div class="coustomer-comments">
+                                                <div class="coustomer-star-rating">
+                                                    <img src="Images/icon start.png" alt="#">
+                                                    <img src="Images/icon start.png" alt="#">
+                                                    <img src="Images/icon start.png" alt="#">
+                                                    <img src="Images/icon start.png" alt="#">
+                                                    <img src="Images/icon start.png" alt="#">
+                                                </div>
+                                                <div>
+                                                    <p>However, if they see other members in their social network
+                                                        actively
+                                                        participating, it makes investing time into a social media
+                                                        profile both fun
+                                                        and easy. Pump Insta is here to help!</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="row">
+                                            <div class=" d-flex justify-content-between">
+                                                <div class="user-react-icons ">
+                                                    <img src="Images/icon react.png" alt="#">
+                                                    <img src="Images/icon massage.png" alt="#">
+                                                    <img src="Images/icon share.png" alt="#">
+                                                </div>
+                                                <div>
+                                                    <img src="Images/icon save.png" alt="#">
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col coustomer-review">
+                                    <div class="coustomer-review-detalis">
+                                        <div class="row">
+                                            <div class="d-flex align-items-center justify-content-between">
+                                                <div class="d-flex align-items-center">
+                                                    <img src="Images/coustomer-3.png" alt="#">
+                                                    <h4 class="fw-semibold">Emmett Bowers</h4>
+                                                </div>
+                                                <img src="Images/icon details.png" alt="#" width="40.35px"
+                                                    height="6.78px">
+                                            </div>
+                                        </div>
+                                        <div class="row">
+                                            <div class="coustomer-comments">
+                                                <div class="coustomer-star-rating">
+                                                    <img src="Images/icon start.png" alt="#">
+                                                    <img src="Images/icon start.png" alt="#">
+                                                    <img src="Images/icon start.png" alt="#">
+                                                    <img src="Images/icon start.png" alt="#">
+                                                    <img src="Images/icon start.png" alt="#">
+                                                </div>
+                                                <div>
+                                                    <p>However, if they see other members in their social network
+                                                        actively
+                                                        participating, it makes investing time into a social media
+                                                        profile both fun
+                                                        and easy. Pump Insta is here to help!</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="row">
+                                            <div class=" d-flex justify-content-between">
+                                                <div class="user-react-icons ">
+                                                    <img src="Images/icon react.png" alt="#">
+                                                    <img src="Images/icon massage.png" alt="#">
+                                                    <img src="Images/icon share.png" alt="#">
+                                                </div>
+                                                <div>
+                                                    <img src="Images/icon save.png" alt="#">
+                                                </div>
+                                            </div>
+                                        </div>
                                     </div>
                                 </div>
                             </div>
+                        </div>
+                        <div class="carousel-item">
                             <div class="row">
-                                <div class=" d-flex justify-content-between">
-                                    <div class="user-react-icons ">
-                                        <img src="Images/icon react.png" alt="#">
-                                        <img src="Images/icon massage.png" alt="#">
-                                        <img src="Images/icon share.png" alt="#">
+                                <div class="col coustomer-review">
+                                    <div class="coustomer-review-detalis">
+                                        <div class="row">
+                                            <div class="d-flex align-items-center justify-content-between">
+                                                <div class="d-flex align-items-center">
+                                                    <img src="Images/coustomer-1.png" alt="#">
+                                                    <h4 class="fw-semibold">Lynn Patterson</h4>
+                                                </div>
+                                                <img src="Images/icon details.png" alt="#" width="40.35px"
+                                                    height="6.78px">
+                                            </div>
+                                        </div>
+                                        <div class="row">
+                                            <div class="coustomer-comments">
+                                                <div class="coustomer-star-rating">
+                                                    <img src="Images/icon start.png" alt="#">
+                                                    <img src="Images/icon start.png" alt="#">
+                                                    <img src="Images/icon start.png" alt="#">
+                                                    <img src="Images/icon start.png" alt="#">
+                                                    <img src="Images/icon start.png" alt="#">
+                                                </div>
+                                                <div>
+                                                    <p>However, if they see other members in their social network
+                                                        actively
+                                                        participating, it makes investing time into a social media
+                                                        profile both fun
+                                                        and easy. Pump Insta is here to help!</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="row">
+                                            <div class=" d-flex justify-content-between">
+                                                <div class="user-react-icons ">
+                                                    <img src="Images/icon react.png" alt="#">
+                                                    <img src="Images/icon massage.png" alt="#">
+                                                    <img src="Images/icon share.png" alt="#">
+                                                </div>
+                                                <div>
+                                                    <img src="Images/icon save.png" alt="#">
+                                                </div>
+                                            </div>
+                                        </div>
                                     </div>
-                                    <div>
-                                        <img src="Images/icon save.png" alt="#">
+                                </div>
+                                <div class="col coustomer-review">
+                                    <div class="coustomer-review-detalis">
+                                        <div class="row">
+                                            <div class="d-flex align-items-center justify-content-between">
+                                                <div class="d-flex align-items-center">
+                                                    <img src="Images/coustomer-2.png" alt="#">
+                                                    <h4 class="fw-semibold">@Kiyan S.</h4>
+                                                </div>
+                                                <img src="Images/icon details.png" alt="#" width="40.35px"
+                                                    height="6.78px">
+                                            </div>
+                                        </div>
+                                        <div class="row">
+                                            <div class="coustomer-comments">
+                                                <div class="coustomer-star-rating">
+                                                    <img src="Images/icon start.png" alt="#">
+                                                    <img src="Images/icon start.png" alt="#">
+                                                    <img src="Images/icon start.png" alt="#">
+                                                    <img src="Images/icon start.png" alt="#">
+                                                    <img src="Images/icon start.png" alt="#">
+                                                </div>
+                                                <div>
+                                                    <p>However, if they see other members in their social network
+                                                        actively
+                                                        participating, it makes investing time into a social media
+                                                        profile both fun
+                                                        and easy. Pump Insta is here to help!</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="row">
+                                            <div class=" d-flex justify-content-between">
+                                                <div class="user-react-icons ">
+                                                    <img src="Images/icon react.png" alt="#">
+                                                    <img src="Images/icon massage.png" alt="#">
+                                                    <img src="Images/icon share.png" alt="#">
+                                                </div>
+                                                <div>
+                                                    <img src="Images/icon save.png" alt="#">
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col coustomer-review">
+                                    <div class="coustomer-review-detalis">
+                                        <div class="row">
+                                            <div class="d-flex align-items-center justify-content-between">
+                                                <div class="d-flex align-items-center">
+                                                    <img src="Images/coustomer-3.png" alt="#">
+                                                    <h4 class="fw-semibold">Emmett Bowers</h4>
+                                                </div>
+                                                <img src="Images/icon details.png" alt="#" width="40.35px"
+                                                    height="6.78px">
+                                            </div>
+                                        </div>
+                                        <div class="row">
+                                            <div class="coustomer-comments">
+                                                <div class="coustomer-star-rating">
+                                                    <img src="Images/icon start.png" alt="#">
+                                                    <img src="Images/icon start.png" alt="#">
+                                                    <img src="Images/icon start.png" alt="#">
+                                                    <img src="Images/icon start.png" alt="#">
+                                                    <img src="Images/icon start.png" alt="#">
+                                                </div>
+                                                <div>
+                                                    <p>However, if they see other members in their social network
+                                                        actively
+                                                        participating, it makes investing time into a social media
+                                                        profile both fun
+                                                        and easy. Pump Insta is here to help!</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="row">
+                                            <div class=" d-flex justify-content-between">
+                                                <div class="user-react-icons ">
+                                                    <img src="Images/icon react.png" alt="#">
+                                                    <img src="Images/icon massage.png" alt="#">
+                                                    <img src="Images/icon share.png" alt="#">
+                                                </div>
+                                                <div>
+                                                    <img src="Images/icon save.png" alt="#">
+                                                </div>
+                                            </div>
+                                        </div>
                                     </div>
                                 </div>
                             </div>
                         </div>
                     </div>
-                    <div class="col coustomer-review">
-                        <div class="coustomer-review-detalis">
-                            <div class="row">
-                                <div class="d-flex align-items-center justify-content-between">
-                                    <div class="d-flex align-items-center">
-                                        <img src="Images/coustomer-2.png" alt="#">
-                                        <h4 class="fw-semibold">@Kiyan S.</h4>
-                                    </div>
-                                    <img src="Images/icon details.png" alt="#" width="40.35px" height="6.78px">
-                                </div>
-                            </div>
-                            <div class="row">
-                                <div class="coustomer-comments">
-                                    <div class="coustomer-star-rating">
-                                        <img src="Images/icon start.png" alt="#">
-                                        <img src="Images/icon start.png" alt="#">
-                                        <img src="Images/icon start.png" alt="#">
-                                        <img src="Images/icon start.png" alt="#">
-                                        <img src="Images/icon start.png" alt="#">
-                                    </div>
-                                    <div>
-                                        <p>However, if they see other members in their social network actively
-                                            participating, it makes investing time into a social media profile both fun
-                                            and easy. Pump Insta is here to help!</p>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="row">
-                                <div class=" d-flex justify-content-between">
-                                    <div class="user-react-icons ">
-                                        <img src="Images/icon react.png" alt="#">
-                                        <img src="Images/icon massage.png" alt="#">
-                                        <img src="Images/icon share.png" alt="#">
-                                    </div>
-                                    <div>
-                                        <img src="Images/icon save.png" alt="#">
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col coustomer-review">
-                        <div class="coustomer-review-detalis">
-                            <div class="row">
-                                <div class="d-flex align-items-center justify-content-between">
-                                    <div class="d-flex align-items-center">
-                                        <img src="Images/coustomer-3.png" alt="#">
-                                        <h4 class="fw-semibold">Emmett Bowers</h4>
-                                    </div>
-                                    <img src="Images/icon details.png" alt="#" width="40.35px" height="6.78px">
-                                </div>
-                            </div>
-                            <div class="row">
-                                <div class="coustomer-comments">
-                                    <div class="coustomer-star-rating">
-                                        <img src="Images/icon start.png" alt="#">
-                                        <img src="Images/icon start.png" alt="#">
-                                        <img src="Images/icon start.png" alt="#">
-                                        <img src="Images/icon start.png" alt="#">
-                                        <img src="Images/icon start.png" alt="#">
-                                    </div>
-                                    <div>
-                                        <p>However, if they see other members in their social network actively
-                                            participating, it makes investing time into a social media profile both fun
-                                            and easy. Pump Insta is here to help!</p>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="row">
-                                <div class=" d-flex justify-content-between">
-                                    <div class="user-react-icons ">
-                                        <img src="Images/icon react.png" alt="#">
-                                        <img src="Images/icon massage.png" alt="#">
-                                        <img src="Images/icon share.png" alt="#">
-                                    </div>
-                                    <div>
-                                        <img src="Images/icon save.png" alt="#">
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
+                    <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators"
+                        data-bs-slide="prev">
+                        <span aria-hidden="true">
+                            <i class="fa-solid fa-arrow-left carousel-arrow-left"></i>
+                        </span>
+                        <span class="visually-hidden">Previous</span>
+                    </button>
+                    <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators"
+                        data-bs-slide="next">
+                        <span aria-hidden="true">
+                            <i class="fa-solid fa-arrow-right carousel-arrow-right"></i>
+                        </span>
+                        <span class="visually-hidden">Next</span>
+                    </button>
                 </div>
+
             </div>
         </div>
     </section>
@@ -449,7 +801,7 @@
         </div>
 
         <div class="row">
-            <div class="col-6">
+            <div class="col-md-6">
                 <div class="accordion" id="accordionExample">
                     <div class="accordion-item">
                         <h2 class="accordion-header">
@@ -461,7 +813,10 @@
                         <div id="collapseOne" class="accordion-collapse collapse show"
                             data-bs-parent="#accordionExample">
                             <div class="accordion-body">
-                                However, if they see other members in their social network actively participating,  it makes investing time into a social media profile both fun and easy. Pump Insta is here to help! it makes investing time into a social media profile both fun and easy. Pump Insta is here to help!
+                                However, if they see other members in their social network actively participating, it
+                                makes investing time into a social media profile both fun and easy. Pump Insta is here
+                                to help! it makes investing time into a social media profile both fun and easy. Pump
+                                Insta is here to help!
                             </div>
                         </div>
                     </div>
@@ -504,7 +859,7 @@
                 </div>
             </div>
 
-            <div class="col-6">
+            <div class="col-md-6">
                 <div class="accordion accordion-flush" id="accordionFlushExample">
                     <div class="accordion-item">
                         <h2 class="accordion-header">
@@ -560,16 +915,17 @@
     <!--Everything You Need to Know Part End-->
 
     <!-- "Footer part start" -->
-     <section id="Footer">
+    <section id="Footer">
         <div class="container">
             <div class="row footer-main">
-                <div class="col-4 footer-left">
+                <div class="col-md-4 footer-left">
                     <img src="Images/00 logo.png" alt="#">
-                    <p>However, if they see other members in their social network actively participating,  it makes investing time into a social.</p>
+                    <p>However, if they see other members in their social network actively participating, it makes
+                        investing time into a social.</p>
                     <img src="Images/icon fb.svg" alt="#">
                     <img src="Images/icon linkdine.svg" alt="#">
                 </div>
-                <div class="col-4 footer-center">
+                <div class="col-md-4 footer-center">
                     <h6 class="fw-semibold">Our Policy</h6>
                     <ul class="d-flex flex-column footer-list-items fw-normal">
                         <li class="text-start"><a href="#" class="text-start">Search</a></li>
@@ -581,7 +937,7 @@
                         <li><a href="#">Refund Policy</a></li>
                     </ul>
                 </div>
-                <div class="col-4 footer-right">
+                <div class="col-md-4 footer-right">
                     <h6 lass="fw-semibold">Sign Up & Save</h6>
                     <p>However, if they see other members in their social network actively.</p>
                     <div class="footer-right-sign-up">
@@ -591,10 +947,11 @@
                 </div>
             </div>
         </div>
-     </section>
+    </section>
     <!-- "Footer part end" -->
 
     <script src="JS/bootstrap.bundle.min.js"></script>
     <script src="JS/all.min.js"></script>
 </body>
+
 </html>

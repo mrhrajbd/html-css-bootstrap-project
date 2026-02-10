@@ -19,6 +19,9 @@ p{
 li{
     list-style: none;
 }
+p span{
+    display: block;
+}
 
 /* Universal CSS Start */
 
@@ -27,7 +30,7 @@ li{
     padding-left: 196px;
 }
 .navbar-nav{
-    gap:60px;
+    gap: 0px 60px;
     font-size: 18px;
     font-weight: 500;
 }
@@ -35,6 +38,7 @@ li{
     color:#E90024;
 }
 .nav-button{
+    margin-left: 160px;
     gap:16px;
 }
 .btn{
@@ -68,13 +72,11 @@ li{
     margin-bottom: 150px;
     background-color: #F4F4F4;
     height: 300px;
-    padding: 97px 111px 0px 112px;
+
     line-height: 55px;
     border-radius: 30px;
 }
-.instragram-like-count{
-    gap:149px;
-}
+
 .like-count{
     gap:8px;
 }
@@ -253,6 +255,28 @@ li{
 .user-react-icons img{
     padding-right: 15px;
 }
+
+.carousel-arrow-left{
+    color: #E90024;
+    position: absolute;
+    right: 175px;
+    font-size: 35px;
+}
+.carousel-arrow-right{
+    color: #E90024;
+    position: absolute;
+    left: 175px;
+    font-size: 35px;
+}
+.carousel-indicators [data-bs-target] {
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background-color: #E90024;
+}
+.carousel-indicators {
+    bottom: -40px;
+}
 /* Customer Rating Part End */
 
 /* FAQ Section Start */
@@ -332,6 +356,10 @@ li{
     color: #787878;
     font-size: 16px;
     list-style: 26px;
+}
+.footer-list-items a:hover{
+    color: #1E1E1E;
+
 }
 .footer-right h6{
     font-size: 20px;

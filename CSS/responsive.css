@@ -1,0 +1,192 @@
+@media (max-width:768px){
+
+/* Universal CSS Start */
+
+h2 {
+    color: #1E1E1E;
+    font-size: 30px;
+}
+p {
+    color: #787878;
+    font-size: 11px;
+}
+span{
+    display: inline;
+}
+/* Universal CSS End */
+
+/* Navbar Start */
+.navbar-collapse {
+    padding-left: 0px;
+}
+.navbar-nav{
+    font-size: 16px;
+}
+.nav-button {
+    margin-left: auto;
+}
+.btn {
+    font-size: 16px;
+    padding: 6px 20px;
+}
+.navbar-toggler:focus {
+    box-shadow: none;
+}
+.navbar-nav a:hover {
+    font-weight: 700;
+}
+/* Navbar End */
+
+/* Hero Section Start */
+.instragam h1 {
+    margin-top: 50px;
+    font-size: 28.6px;
+    width: 426px;
+    line-height: 44.3px;
+}
+.instragam p {
+    font-size: 16px;
+    line-height: 26px;
+}
+.background-image{
+    display: none;
+}
+/* Hero Section End */
+
+/* Instragram Likes Section Start */
+.like-count {
+    gap: 0px;
+}
+.instragram-like {
+    margin: 0 auto;
+    margin-top: 60px;
+    margin-bottom: 60px;
+    row-gap: 25px;
+    padding-top: 25px;
+    height: 100%;
+}
+/* Instragram Likes Section End */
+
+/* How Pump Insta Work Part Start */
+.pump-insta {
+    width: 100%;
+    padding-bottom: 30px;
+}
+.pump-insta h2 {
+    padding-bottom: 3px;
+}
+.instra-work-items {
+    height: 280px;
+    margin-top: 30px;
+    padding: 30px 40px;
+    text-align: center;
+}
+.instra-work-items h3 {
+    padding: 20px 0px 0px 0px;
+}
+/* How Pump Insta Work Part End */
+
+/* play gone Part Start */
+.play-gone-out-circle {
+    height: 110px;
+    width: 110px;
+}
+.play-gone-in-circle {
+    height: 70px;
+    width: 70px;
+}
+.play-icon{
+    height: 50%;
+    width: 50%;
+}
+.play-gone-bannar {
+    margin: 60px 0px;
+}
+/* play gone Part End */
+
+/* Why choose Insta Start */
+.choose-insta {
+    padding-top: 30px;
+}
+.choose-insta p {
+    padding-top: 8px;
+    padding-bottom: 20px;
+}
+.why-choose-insta-items {
+    text-align: center;
+    height: 366px;
+    width: 100%;
+    padding: 39px 50px;
+    margin-bottom: 60px;
+}
+/* Why choose Insta End */
+
+/* How Pump Insta Work Section Start  */
+.how-pump-insta-work-items-header {
+    padding-top: 30px;
+}
+.how-pump-insta-work-header h2 {
+    padding: 30px 0px 0px 0px;
+}
+.how-pump-insta-work {
+    margin-top: 0px;
+}
+.how-pump-insta-work-items h3 {
+    padding: 30px 0px 8px 0px;
+}
+.how-pump-insta-work-items ul li {
+    margin-bottom: 3px;
+}
+.how-pump-insta-work-items h2 {
+    padding: 11px 0px 23px 90px;
+}
+.how-pump-insta-work-items {
+    height: 100%;
+    padding-bottom: 30px;
+}
+/* How Pump Insta Work Section End  */
+
+/* Our Customer Rating Part Start */
+#Customer-Rating {
+    margin: 60px 0px;
+}
+.coustomer-review-part {
+    margin-top: -10px;
+    margin-bottom: 60px;
+}
+.carousel-indicators {
+    display: none;
+}
+/* Our Customer Rating Part End */
+
+/* Footer Part Start */
+#Footer {
+    margin-top: 60px;
+    height: 100%;
+}
+.footer-main {
+    padding-top: 30px;
+}
+.footer-left p {
+    margin-top: 20px;
+    padding: 0px;
+}
+.footer-center{
+    margin-top: 30px;
+}
+.footer-list-items {
+    margin-top: 20px;
+    gap: 11px;
+}
+.footer-right{
+    margin-bottom: 10px;
+}
+.footer-right h6 {
+    margin-top: 20px;
+}
+.footer-right p {
+    padding: 0px 0px 11px 0px;
+}
+/* Footer Part End */
+
+}
